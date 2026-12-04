@@ -5,7 +5,7 @@
 **See the battery level of your Bluetooth devices right on the Windows desktop.**
 
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows&logoColor=white)
-![.NET Framework](https://img.shields.io/badge/.NET%20Framework-4.x-512BD4)
+![Rust](https://img.shields.io/badge/Rust-native-DEA584?logo=rust&logoColor=white)
 ![No install](https://img.shields.io/badge/dependencies-none-success)
 
 <img src="docs/widget.svg" alt="Widget preview" width="280">
@@ -19,7 +19,7 @@
 - ✅ **You pick the devices.** Right-click → **Devices** to add or remove any paired device.
 - 🔄 **Refreshes every 5 minutes.** Click **↻** to refresh now.
 - 🚀 **Can start with Windows.** Turn it on from the right-click menu.
-- 🪶 **One small exe.** No installer, no background services and no admin rights.
+- 🪶 **Tiny.** One 260 KB exe using about 4 MB of memory. No installer, no background services and no admin rights.
 
 ## 🚀 Get started
 
@@ -30,7 +30,7 @@ cd bt-battery-widget
 .\bin\BtBatteryWidget.exe
 ```
 
-`build.cmd` uses the C# compiler that ships with Windows, so you don't need Visual Studio or the .NET SDK.
+Building needs [Rust](https://rustup.rs) and Visual Studio's **Desktop development with C++** tools (with the Windows SDK).
 
 ## 🖱️ Using it
 
