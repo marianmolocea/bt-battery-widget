@@ -1,6 +1,8 @@
 <div align="center">
 
-# 🔋 Bluetooth Battery Widget
+<img src="docs/icon.png" alt="Bluetooth Battery Widget icon" width="96">
+
+# Bluetooth Battery Widget
 
 **See the battery level of your Bluetooth devices right on the Windows desktop.**
 
